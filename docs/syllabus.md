@@ -82,7 +82,7 @@ These units are a rough organization of the topics in the order covered, they wi
 	- Digital Logic
 	- Circuits
 	- Basic Computer Organization
-	- Von Neumann Arcitecture
+	- Von Neumann Architecture
 	- Assembly and Machine Languages
 
 

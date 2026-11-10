@@ -62,6 +62,7 @@ nav:
     - Transistors->CPU: lessons/6_transistors_2_pc.md
     - Gates and Circuits: lessons/7_gates_circuits.md
     - Circuits 2 - MUX and ALU: lessons/8_circuits_2.md
+    - Circuits 3 - Subtraction and Flags: lessons/9_circuits_3.md
   - Labs:
     - C Compilation: labs/c_compilation.md
   - Homework:
