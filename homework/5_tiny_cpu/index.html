@@ -1174,10 +1174,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#due-date-121126" class="md-nav__link">
+  <a href="#due-date-121726" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Due Date: 12/11/26
+        Due Date: 12/17/26
       
     </span>
   </a>
@@ -1531,10 +1531,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#due-date-121126" class="md-nav__link">
+  <a href="#due-date-121726" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Due Date: 12/11/26
+        Due Date: 12/17/26
       
     </span>
   </a>
@@ -1911,7 +1911,7 @@
 
 
 <h1 id="tinycpu-simulating-a-cpu">tinyCPU: Simulating a CPU</h1>
-<h2 id="due-date-121126">Due Date: 12/11/26</h2>
+<h2 id="due-date-121726">Due Date: 12/17/26</h2>
 <h2 id="description">Description</h2>
 <p>In this homework, you will create the CPU struct complete with shared memory, a program counter, registers, and instruction set. Culminating in you making your own programs in the machine code we develop.</p>
 <p>This HW will primarily have you interacting with the fetch-&gt;decode-&gt;execute loop that is at the core of most CPUs. Rather than building this CPU from the simulated gates up, we will be working more top-down, working from the things that a CPU needs to do and then implementing it into code.</p>
@@ -1920,7 +1920,7 @@
 <p>Before diving into the code, we need to first lay out the spec we are going to be developing. This is something that all CPUs have created as a reference for programmers and hardware manufacturers that codifies the basic operations of the chip and how to interact with it.</p>
 <p>It is also used by virtual machine and emulator developers so the can fully simulate the target system they want. If their simulation follows the spec, it can run the same machine code as the real-life machine. We will be taking the role of a simulator developer implementing the spec in C code.</p>
 <p>Remember this is an <strong>EXTREMELY</strong> simplified look at both real CPU specs and the process of emulation. However, this can be expanded upon to resemble other fully fleshed out CPU specs given enough time.</p>
-<p>Below is the website spec that is a little more explanatory and less true to real CPU specs. I had an LLM Chat bot develop a more real looking spec so you can see how to translate between the two. You can download it here.</p>
+<p>Below is the website spec that is a little more explanatory and less true to real CPU specs. I had an LLM Chat bot develop a more real looking spec so you can see how to translate between the two. You can download it [[tinyCPU_spec.docx|here]].</p>
 <h3 id="overview">Overview</h3>
 <p>tinyCPU is a simple, 8-bit educational processor designed to do the bare minimum functions of a CPU with the intent of being simulated in code and not brought to reality in hardware (although possible). It has the following core functions:</p>
 <ul>
