@@ -9,6 +9,8 @@
       
       
       
+        <link rel="prev" href="../4_alu_and_gates/">
+      
       
       
         
@@ -19,7 +21,7 @@
     
     
       
-        <title>tinyCPU: Simulating a CPU - CS 220 - Computer Organization</title>
+        <title>Homework 5 - TinyCPU - CS 220 - Computer Organization</title>
       
     
     
@@ -107,7 +109,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              tinyCPU: Simulating a CPU
+              Homework 5 - TinyCPU
             
           </span>
         </div>
@@ -314,10 +316,12 @@
   
   
   
+    
+  
   
     
     
-      <li class="md-tabs__item">
+      <li class="md-tabs__item md-tabs__item--active">
         <a href="../how_to_hand_in/" class="md-tabs__link">
           
   
@@ -882,28 +886,31 @@
       
   
   
+    
   
   
+  
     
     
     
     
+      
+        
+        
       
       
         
       
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
         
           
-        
-        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
-        
-          
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -921,7 +928,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1100,6 +1107,396 @@
 
               
             
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Homework 5 - TinyCPU
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Homework 5 - TinyCPU
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#due-date-121126" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Due Date: 12/11/26
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-cpu-spec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The CPU Spec
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The CPU Spec">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overview" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overview
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hardware-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#memory-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Memory Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#registers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Registers
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#instruction-set-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instruction Set Architecture
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Instruction Set Architecture">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#instruction-encoding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instruction Encoding
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#operand-conventions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Operand Conventions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#opcode-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opcode Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alu-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ALU Behavior
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#framebuffer-and-display" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Framebuffer and Display
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cpu-execution-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CPU Execution Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reset-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reset State
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#program-encoding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Program Encoding
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#looping-example-draw-a-vertical-line" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Looping Example - Draw a Vertical Line
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tiny-assembly" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tiny Assembly
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#project-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Project Structure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-1-familiarize-yourself-with-the-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Part 1: Familiarize Yourself with the Code
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-2-isa-implementation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Part 2: ISA Implementation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Part 2: ISA Implementation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-the-tinycpu-struct" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. The tinyCPU struct
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-tinycpu-main-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 tinyCPU Main Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-test-pass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Test Pass
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-run-some-tiny-programs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4 Run Some .tiny Programs
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#part-3-make-your-own-tiny-programs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Part 3: Make Your Own .tiny Programs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#grading-rubric" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grading Rubric
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1134,10 +1531,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#due-date-42626" class="md-nav__link">
+  <a href="#due-date-121126" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Due Date: 4/26/26
+        Due Date: 12/11/26
       
     </span>
   </a>
@@ -1466,6 +1863,46 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../how_to_hand_in/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Homework
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 
@@ -1474,16 +1911,16 @@
 
 
 <h1 id="tinycpu-simulating-a-cpu">tinyCPU: Simulating a CPU</h1>
-<h2 id="due-date-42626">Due Date: 4/26/26</h2>
+<h2 id="due-date-121126">Due Date: 12/11/26</h2>
 <h2 id="description">Description</h2>
-<p>In this homework, you will be building on the previous homework's ideas to create a fleshed out simulated virtual tinyCPU. You will create the CPU struct complete with shared memory, a program counter, registers, and instruction set. Culminating in you making your own programs in the machine code we develop.</p>
-<p>This HW will primarily have you interacting with the fetch-&gt;decode-&gt;execute loop that is at the core of most CPUs. Rather than building this CPU from the simulated gates up, we will be working more top-down, working from the things that a CPU needs to do and then implementing it into code. </p>
+<p>In this homework, you will create the CPU struct complete with shared memory, a program counter, registers, and instruction set. Culminating in you making your own programs in the machine code we develop.</p>
+<p>This HW will primarily have you interacting with the fetch-&gt;decode-&gt;execute loop that is at the core of most CPUs. Rather than building this CPU from the simulated gates up, we will be working more top-down, working from the things that a CPU needs to do and then implementing it into code.</p>
 <p>It should be said that this is not exactly how real CPUs work, after all they do not have the liberty of switch cases or the operators in C. This is however technically a virtual machine simulating a fake CPU that I designed. We could go in and develop each NOT/AND/OR/XOR block, make a bit ripple carry adder, and route everything with a big MUX, however here, we want to develop an understanding of the general process the CPU goes through and the fetch-&gt;decode-&gt;execute loop.</p>
 <h2 id="the-cpu-spec">The CPU Spec</h2>
 <p>Before diving into the code, we need to first lay out the spec we are going to be developing. This is something that all CPUs have created as a reference for programmers and hardware manufacturers that codifies the basic operations of the chip and how to interact with it.</p>
 <p>It is also used by virtual machine and emulator developers so the can fully simulate the target system they want. If their simulation follows the spec, it can run the same machine code as the real-life machine. We will be taking the role of a simulator developer implementing the spec in C code.</p>
 <p>Remember this is an <strong>EXTREMELY</strong> simplified look at both real CPU specs and the process of emulation. However, this can be expanded upon to resemble other fully fleshed out CPU specs given enough time.</p>
-<p>Below is the website spec that is a little more explanatory and less true to real CPU specs. I had an LLM Chat bot develop a more real looking spec so you can see how to translate between the two. You can download it <a href="../tinyCPU_spec.docx">here</a>. </p>
+<p>Below is the website spec that is a little more explanatory and less true to real CPU specs. I had an LLM Chat bot develop a more real looking spec so you can see how to translate between the two. You can download it here.</p>
 <h3 id="overview">Overview</h3>
 <p>tinyCPU is a simple, 8-bit educational processor designed to do the bare minimum functions of a CPU with the intent of being simulated in code and not brought to reality in hardware (although possible). It has the following core functions:</p>
 <ul>
@@ -1523,6 +1960,10 @@
 <td>3 bytes wide - holds one fetched instruction (opcode, A, B)</td>
 </tr>
 <tr>
+<td>Status Flags</td>
+<td>Two 1-bit flags: zero (ZF) and carry (CF); set only by CMP</td>
+</tr>
+<tr>
 <td>Framebuffer / Screen</td>
 <td>64 × 64 monochrome pixel grid (W=64, H=64)</td>
 </tr>
@@ -1532,14 +1973,14 @@
 </tr>
 <tr>
 <td>Instruction count</td>
-<td>20 instructions (opcodes 0 - 19)</td>
+<td>26 instructions (opcodes 0 - 25)</td>
 </tr>
 </tbody>
 </table>
 <h3 id="memory-model">Memory Model</h3>
 <p>The memory for both program code and data is stored in an array of 256 bytes (0-255 indexes; perfect for a single byte PC). This means that instructions and data share the same instruction space, just like the Von Neumann specification.</p>
 <p>Programs are loaded in starting at address 0. Because of the 3-byte long instructions, instructions are accessed every 3 bytes in the memory. This means that instruction N is at byte address N x 3. The PC always holds a single byte address and we use offsets to decode the instruction; PC+0 for the op code, PC+1 for the first operand, and PC+2 for the second operand. After the 3 parts have been decoded, we increment the PC forward by 3.</p>
-<p>The jump instructions tell the PC to "jump" to a new address space and resume decoding instructions in the way described above. However note that JMP, JZ, and JNZ jump to the instruction number not the raw address in memory. The CPU will convert it in the following way: byte_address = instruction_number x 3. </p>
+<p>The jump instructions tell the PC to "jump" to a new address space and resume decoding instructions in the way described above. However note that all jump instructions except JMPI (JMP, JNZ, JZ, JEQ, JNE, JLO, and JHS) jump to the instruction number not the raw address in memory. The CPU will convert it in the following way: byte_address = instruction_number x 3. JMPI reads the instruction number from a register and converts it the same way.</p>
 <p>The memory after the last instruction may be used for data that your program can use. This extra space is sometime used for storing things like sprite information for when you want to draw a specific pattern. That space historically has been used for:</p>
 <ul>
 <li>Lookup tables for hard to calculate values (sin/cos, colors, etc)</li>
@@ -1561,7 +2002,7 @@
 </thead>
 <tbody>
 <tr>
-<td>Opcode (0-19)</td>
+<td>Opcode (0-25)</td>
 <td>Operand A</td>
 <td>Operand B</td>
 </tr>
@@ -1678,6 +2119,13 @@
 <td>Rd = Rd − Rs (mod 256)</td>
 </tr>
 <tr>
+<td>6</td>
+<td>ADDI</td>
+<td>Rd</td>
+<td>imm8</td>
+<td>Rd = Rd + imm8 (mod 256), flags unchanged</td>
+</tr>
+<tr>
 <td><strong>Bitwise / Logic</strong></td>
 <td></td>
 <td></td>
@@ -1685,46 +2133,60 @@
 <td></td>
 </tr>
 <tr>
-<td>6</td>
+<td>7</td>
 <td>AND</td>
 <td>Rd</td>
 <td>Rs</td>
 <td>Rd = Rd &amp; Rs</td>
 </tr>
 <tr>
-<td>7</td>
+<td>8</td>
 <td>OR</td>
 <td>Rd</td>
 <td>Rs</td>
 <td>Rd = Rd | Rs</td>
 </tr>
 <tr>
-<td>8</td>
+<td>9</td>
 <td>XOR</td>
 <td>Rd</td>
 <td>Rs</td>
 <td>Rd = Rd ^ Rs</td>
 </tr>
 <tr>
-<td>9</td>
+<td>10</td>
 <td>NOT</td>
 <td>Rd</td>
 <td>---</td>
 <td>Rd = ~Rd</td>
 </tr>
 <tr>
-<td>10</td>
+<td>11</td>
 <td>LSL</td>
 <td>Rd</td>
 <td>Rs</td>
 <td>Rd = Rd &lt;&lt; (Rs &amp; 7)</td>
 </tr>
 <tr>
-<td>11</td>
+<td>12</td>
 <td>LSR</td>
 <td>Rd</td>
 <td>Rs</td>
 <td>Rd = Rd &gt;&gt; (Rs &amp; 7)</td>
+</tr>
+<tr>
+<td><strong>Comparison</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>13</td>
+<td>CMP</td>
+<td>Rd</td>
+<td>Rs</td>
+<td>compute Rd − Rs, set ZF and CF, discard result</td>
 </tr>
 <tr>
 <td><strong>Control Flow</strong></td>
@@ -1734,35 +2196,63 @@
 <td></td>
 </tr>
 <tr>
-<td>12</td>
+<td>14</td>
 <td>JMP</td>
 <td>target</td>
 <td>---</td>
 <td>PC = target × 3</td>
 </tr>
 <tr>
-<td>13</td>
+<td>15</td>
 <td>JMPI</td>
 <td>Ra</td>
 <td>---</td>
 <td>PC = reg[Ra] × 3</td>
 </tr>
 <tr>
-<td>14</td>
+<td>16</td>
 <td>JNZ</td>
 <td>Rc</td>
 <td>target</td>
 <td>if Rc ≠ 0: PC = target × 3</td>
 </tr>
 <tr>
-<td>15</td>
+<td>17</td>
 <td>JZ</td>
 <td>Rc</td>
 <td>target</td>
 <td>if Rc = 0: PC = target × 3</td>
 </tr>
 <tr>
-<td>16</td>
+<td>18</td>
+<td>JEQ</td>
+<td>target</td>
+<td>---</td>
+<td>if ZF = 1: PC = target × 3</td>
+</tr>
+<tr>
+<td>19</td>
+<td>JNE</td>
+<td>target</td>
+<td>---</td>
+<td>if ZF = 0: PC = target × 3</td>
+</tr>
+<tr>
+<td>20</td>
+<td>JLO</td>
+<td>target</td>
+<td>---</td>
+<td>if CF = 0: PC = target × 3 (unsigned &lt;)</td>
+</tr>
+<tr>
+<td>21</td>
+<td>JHS</td>
+<td>target</td>
+<td>---</td>
+<td>if CF = 1: PC = target × 3 (unsigned ≥)</td>
+</tr>
+<tr>
+<td>22</td>
 <td>HALT</td>
 <td>---</td>
 <td>---</td>
@@ -1776,21 +2266,21 @@
 <td></td>
 </tr>
 <tr>
-<td>17</td>
+<td>23</td>
 <td>DRAW</td>
 <td>Rx</td>
 <td>Ry</td>
 <td>screen[Ry][Rx] = 1</td>
 </tr>
 <tr>
-<td>18</td>
+<td>24</td>
 <td>DRAWOFF</td>
 <td>Rx</td>
 <td>Ry</td>
 <td>screen[Ry][Rx] = 0</td>
 </tr>
 <tr>
-<td>19</td>
+<td>25</td>
 <td>CLEAR</td>
 <td>mode</td>
 <td>---</td>
@@ -1799,10 +2289,12 @@
 </tbody>
 </table>
 <h3 id="alu-behavior">ALU Behavior</h3>
-<p>The ALU supports eight operations: ADD, SUB, NOT, AND, OR, XOR, LSL, and LSR. All arithmetic is performed on unsigned 8-bit values with natural wrap-around (modulo 256). Shift amounts are masked to the low 3-bits (aka ANDed with 7 to make range 0-7 shifts). There are no carry flags, overflow flags, or signed arithmetic modes.</p>
+<p>The ALU supports eight operations: ADD, SUB, NOT, AND, OR, XOR, LSL, and LSR. ADDI uses the ADD operation with an immediate value as the second input. All arithmetic is performed on unsigned 8-bit values with natural wrap-around (modulo 256). Shift amounts are masked to the low 3-bits (aka ANDed with 7 to make range 0-7 shifts). There is no overflow flag, negative flag, or signed arithmetic mode.</p>
+<p>Status flags: CMP computes Rd − Rs using the same adder circuit as SUB (Rd + ~Rs + 1), discards the result, and records two flags. ZF (zero flag) is 1 if the 8-bit result is 0, meaning Rd = Rs. CF (carry flag) is the carry out of the adder: 1 if no borrow occurred (Rd ≥ Rs), 0 if a borrow occurred (Rd &lt; Rs). This follows the ARM convention; x86 inverts the carry flag on subtraction.</p>
+<p>Only CMP changes the flags; they keep their values until the next CMP or reset. JEQ, JNE, JLO, and JHS test the flags, while JZ and JNZ test a register and ignore ZF. All comparisons are unsigned. To test Rd &gt; Rs or Rd ≤ Rs, swap the CMP operands and use JLO or JHS.</p>
 <h3 id="framebuffer-and-display">Framebuffer and Display</h3>
 <p>The CPU includes a 64 × 64 monochrome framebuffer. Each pixel is either on (1) or off (0). The framebuffer is separate from the 256-byte memory, it cannot be read or written through LD/ST instructions; it is accessible only via DRAW, DRAWOFF, and CLEAR.</p>
-<p>Coordinate origin (0, 0) is at the top-left corner. The X axis increases to the right; the Y axis increases downward. Pixel (x, y) maps to screen[y][x] in row-major order.  </p>
+<p>Coordinate origin (0, 0) is at the top-left corner. The X axis increases to the right; the Y axis increases downward. Pixel (x, y) maps to screen[y][x] in row-major order.</p>
 <p>DRAW sets a pixel on. DRAWOFF sets a pixel off. CLEAR with mode 0 blanks the entire framebuffer; CLEAR with mode 1 fills it completely. Out-of-bounds DRAW and DRAWOFF instructions (x &gt;= 64 or y &gt;= 64) are silently ignored and have no effect.</p>
 <h3 id="cpu-execution-model">CPU Execution Model</h3>
 <p>The CPU follow a standard three-stage loop:</p>
@@ -1815,9 +2307,10 @@
 <h3 id="reset-state">Reset State</h3>
 <p>When the CPU is initialized or when it is reset, all of the following are zeroed out:</p>
 <ul>
-<li>All 16 registers (R0–R15 = 0)    </li>
+<li>All 16 registers (R0–R15 = 0)</li>
 <li>Program Counter (PC = 0)</li>
 <li>Zero Flag (ZF = 0)</li>
+<li>Carry Flag (CF = 0)</li>
 <li>Halted flag (false)</li>
 <li>Memory (all 256 bytes = 0)</li>
 <li>Framebuffer (all 64×64 pixels = 0)</li>
@@ -1828,24 +2321,24 @@
 <div class="language-c highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="c1">// tinyCPU program using raw opcodes</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kt">uint8_t</span><span class="w"> </span><span class="n">prog</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="w">    </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">42</span><span class="p">,</span><span class="w">     </span><span class="c1">// LDI  RO, 42</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">     </span><span class="c1">// HALT 0, 0</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="w">    </span><span class="mi">22</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">     </span><span class="c1">// HALT 0, 0</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">};</span>
 </span></code></pre></div>
-<p>To aid in programming, there is an enum that labels the opcodes for you and will map them to their opcode numbers to make programming easier:
+<p>To aid in programming, there is an enum that labels the opcodes for you and will map them to their opcode numbers to make programming easier:</p>
 <div class="language-c highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="c1">// tinyCPU program using enum labels</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="n">LDI</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">    </span><span class="p">...</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="n">HALT</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">    </span><span class="n">HALT</span><span class="o">=</span><span class="mi">22</span><span class="p">,</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="p">...</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="n">CLEAR</span><span class="o">=</span><span class="mi">19</span><span class="p">,</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="n">CLEAR</span><span class="o">=</span><span class="mi">25</span><span class="p">,</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span><span class="w"> </span><span class="n">Op</span><span class="p">;</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="kt">uint8_t</span><span class="w"> </span><span class="n">prog</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="w">    </span><span class="n">LDI</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">42</span><span class="p">,</span><span class="w">     </span><span class="c1">// 0, 0, 42,</span>
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">    </span><span class="n">HALT</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">     </span><span class="c1">// 16, 0, 0,</span>
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="w">    </span><span class="n">HALT</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">     </span><span class="c1">// 22, 0, 0,</span>
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="p">};</span>
-</span></code></pre></div></p>
+</span></code></pre></div>
 <h3 id="looping-example-draw-a-vertical-line">Looping Example - Draw a Vertical Line</h3>
 <div class="language-c highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="c1">// Instr# Bytes Meaning</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="c1">// 0 LDI, 0, 0  R0 = 0 (loop counter / y value)</span>
@@ -1866,12 +2359,12 @@
 </span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a><span class="w">    </span><span class="n">DRAW</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">  </span><span class="c1">// Draw(R3, R0)</span>
 </span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a><span class="w">    </span><span class="n">ADD</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">   </span><span class="c1">// R0 += R1</span>
 </span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a><span class="w">    </span><span class="n">SUB</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">   </span><span class="c1">// R2 -= R0</span>
-</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">    </span><span class="n">JNZ</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">   </span><span class="c1">// if R2 != 0 goto instr 2</span>
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a><span class="w">    </span><span class="n">JNZ</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">   </span><span class="c1">// if R2 != 0 goto instr 4</span>
 </span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a><span class="w">    </span><span class="n">HALT</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a><span class="p">};</span>
 </span></code></pre></div>
 <h3 id="tiny-assembly">Tiny Assembly</h3>
-<p>Instead of doing "in-line tinyCPU coding" in C, I have taken the liberty to program and <strong>tinyCPU assembler</strong> so that we can code tinyCPU code inside .tiny files that a program can read. YOUR JOB in this homework is to make the tinyCPU that will run the machine code generated from this assembler. </p>
+<p>Instead of doing "in-line tinyCPU coding" in C, I have taken the liberty to program and <strong>tinyCPU assembler</strong> so that we can code tinyCPU code inside .tiny files that a program can read. YOUR JOB in this homework is to make the tinyCPU that will run the machine code generated from this assembler.</p>
 <p>The basics to coding in tiny Assembly is:</p>
 <ul>
 <li>Every instruction is 3 parts<ul>
@@ -1884,7 +2377,7 @@
 <li>Each operand can only be numbers, usually representing target registers for the operation to work on</li>
 <li>Each part is separated by spaces</li>
 <li>Comments are done using <code>;</code></li>
-<li>When doing jump targets for JMP, JZ, and JNZ, these jump to INSTRUCTION numbers, not line numbers nor absolute memory addresses</li>
+<li>When doing jump targets for JMP, JZ, JNZ, JEQ, JNE, JLO, and JHS (every jump except JMPI), these jump to INSTRUCTION numbers, not line numbers nor absolute memory addresses</li>
 <li>Look at the examples in <code>progs/</code></li>
 </ul>
 <hr />
@@ -1900,7 +2393,7 @@
 </span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>├── progs/
 </span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>│   └── *.tiny                # tinyCPU programs
 </span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>├── answers/                  # Answers for homework short answer questions
-</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>│   └── *.tiny 
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>│   └── *.txt 
 </span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>└── Makefile            # Provided:do not modify
 </span></code></pre></div>
 <p>All files must compile together:</p>
@@ -1912,14 +2405,14 @@
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>make<span class="w"> </span>tinyCPU
 </span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>make<span class="w"> </span><span class="nb">test</span>
 </span></code></pre></div>
-<p>Download the starting point <a href="../tinyCPU.zip">here</a>.</p>
+<p>Download the starting point here <a href="../tinyCPU.zip">here</a>.</p>
 <hr />
 <h2 id="part-1-familiarize-yourself-with-the-code">Part 1: Familiarize Yourself with the Code</h2>
 <p>Before diving into everything, we should take a stroll through the codebase as it is right now so you can best add to it later. In this section are some questions for you to answer about the code base to steer you in the right direction and test understanding.</p>
 <ol>
 <li>What is the purpose of <code>main.c</code>? How do you use the executable that it makes?</li>
 <li>What is an assembler? Generally and in this context.</li>
-<li>After <code>make tinyCPU</code> is ran what happens? </li>
+<li>After <code>make tinyCPU</code> is ran what happens?</li>
 <li>What two files are your main concern according to code comments?</li>
 <li>What is a <code>.tiny</code> file?</li>
 </ol>
@@ -1933,6 +2426,7 @@
 <li>the registers and RAM are arrays of bytes</li>
 <li>the instruction register is separate from the general registers</li>
 <li>the screen is a 2D array of either bytes or bools; up to you</li>
+<li>the two status flags (ZF and CF) are separate from the register file and each only needs to hold a single bit (0 or 1)</li>
 <li>names for struct members are provided to make certain existing functions work</li>
 <li>use provided constant names but fill them in and use accordingly</li>
 </ul>
@@ -1946,7 +2440,7 @@
 </li>
 <li><code>void cpu_load(tinyCPU* cpu, uint8_t* prog, size_t len)</code><ol>
 <li>Load <code>prog</code> into tinyCPU memory starting at memory address 0</li>
-<li>You can do this anyway you like, however if you look up the docs for <code>memset()</code> you may find a standard function for copying memory as well if you get stuck</li>
+<li>You can do this anyway you like, however if you look up the docs for <code>memset()</code> you may find a standard function for copying memory as well if you get stuck (you can always default to a for loop visiting each index and manually copying it over)</li>
 </ol>
 </li>
 <li><code>void cpu_fetch(tinyCPU* cpu)</code><ol>
@@ -1959,14 +2453,17 @@
 <li>It may seem too simple but just implement them according to the docs using C's operators. The idea is that with these primitive operations we are able to program</li>
 <li>Return the result of the operation</li>
 <li>Normally this would be a block of gates but here we implement the simple version. Know that ultimately the idea is that so long as we follow the ISA it doesn't matter what it is made out of</li>
+<li>ADDI and CMP do not get their own ALU operations: ADDI uses the ADD operation with an immediate as the second input, and CMP uses the SUB operation and discards the result</li>
 </ol>
 </li>
 <li><code>void cpu_decode_execute(tinyCPU *cpu)</code><ol>
 <li>This is the combined decode-execute step that will separate out the opcode, operand a, and operand b from the instruction register and then run the correct operation on the CPU memory</li>
 <li>Follow the spec sheet above, the summary table is all you need for this part</li>
 <li>Use the labels for the machine instructions and implement them according to the description</li>
-<li>Keep in mind that we only allow immediate values when we load them into register most of the time, this means that you will be doing a lot of <code>cpu-&gt;reg[a]</code> rather than just using <code>a</code> or <code>b</code></li>
+<li>Keep in mind that we only allow immediate values when we load them into register (LDI) or add them to a register (ADDI) most of the time, this means that you will be doing a lot of <code>cpu-&gt;reg[a]</code> rather than just using <code>a</code> or <code>b</code></li>
 <li>For opcodes DRAW, DRAWOFF, and CLEAR, YOU MUST SET <code>cpu-&gt;needs_render=1</code>. This signals to the renderer that a screen change has been made and that it must render the screen buffer.</li>
+<li>CMP computes Rd − Rs and sets the flags: ZF = 1 if the result is 0 (Rd = Rs), CF = 1 if no borrow occurred (Rd ≥ Rs). The result is discarded and no register changes. Only CMP changes the flags; ADDI and every other instruction leave them alone</li>
+<li>JEQ, JNE, JLO, and JHS test the flags (ZF, ZF, CF, CF respectively) while JZ and JNZ test a register value directly and ignore the flags</li>
 </ol>
 </li>
 </ol>
@@ -1974,7 +2471,7 @@
 <p>After you are comfortable that you have some code that compiles, you can run the test code. Use:</p>
 <div class="language-shell highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>make<span class="w"> </span><span class="nb">test</span>
 </span></code></pre></div>
-<p>To build the test executable. That will create <code>tinyCPU_test</code>, run it and see how you do. It will highlight the main functionality required for the later steps. </p>
+<p>To build the test executable. That will create <code>tinyCPU_test</code>, run it and see how you do. It will highlight the main functionality required for the later steps.</p>
 <h3 id="24-run-some-tiny-programs">2.4 Run Some <code>.tiny</code> Programs</h3>
 <p>With the tests passing on your implementation, it is safe to test <code>main.c</code>'s main functionality as the tinyCPU Assembler. When you run:</p>
 <div class="language-shell highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>make<span class="w"> </span>tinyCPU
@@ -1997,13 +2494,11 @@
 <p>We now have a emulator for a <code>tinyCPU</code> complete with a machine code translator! Might as well code some tiny assembly! Using the previously mentioned <code>.tiny</code> programs and the spec, you are to make your own programs in this little CPU simulator.</p>
 <ol>
 <li><code>progs/cross.tiny</code><ol>
-<li>Use <code>stripe.tiny</code> as a starting point and make a program that will make a cross on the screen, like this:
-<img alt="" src="../../img/tiny_cross.png" /></li>
+<li>Use <code>stripe.tiny</code> as a starting point and make a program that will make a cross on the screen, like this: ../img/tiny_cross.png</li>
 </ol>
 </li>
 <li><code>progs/stripes.tiny</code><ol>
-<li>Use <code>stripe.tiny</code> as a starting point and make a program that will make a striping pattern that has white lines separated by <strong>2 spaces each</strong>, like this:
-<img alt="" src="../../img/tiny_stripes.png" /></li>
+<li>Use <code>stripe.tiny</code> as a starting point and make a program that will make a striping pattern that has white lines separated by <strong>2 spaces each</strong>, like this: ../img/tiny_stripes.png</li>
 </ol>
 </li>
 <li><code>progs/wildcard.tiny</code><ol>
@@ -2052,7 +2547,7 @@
 <td>10</td>
 </tr>
 <tr>
-<td>Part 2.2e: <code>cpu_decode_execute()</code> all 20 opcodes correct</td>
+<td>Part 2.2e: <code>cpu_decode_execute()</code> all 26 opcodes correct</td>
 <td>17</td>
 </tr>
 <tr>
