@@ -1,10 +1,10 @@
 # tinyCPU: Simulating a CPU
 
-## Due Date: 4/26/26
+## Due Date: 12/11/26
 
 ## Description
 
-In this homework, you will be building on the previous homework's ideas to create a fleshed out simulated virtual tinyCPU. You will create the CPU struct complete with shared memory, a program counter, registers, and instruction set. Culminating in you making your own programs in the machine code we develop.
+In this homework, you will create the CPU struct complete with shared memory, a program counter, registers, and instruction set. Culminating in you making your own programs in the machine code we develop.
 
 This HW will primarily have you interacting with the fetch->decode->execute loop that is at the core of most CPUs. Rather than building this CPU from the simulated gates up, we will be working more top-down, working from the things that a CPU needs to do and then implementing it into code. 
 
@@ -204,7 +204,7 @@ uint8_t prog[] = {
 	DRAW, 3, 0,  // Draw(R3, R0)
 	ADD, 0, 1,   // R0 += R1
 	SUB, 2, 0,   // R2 -= R0
-	JNZ, 2, 2,   // if R2 != 0 goto instr 2
+	JNZ, 2, 4,   // if R2 != 0 goto instr 4
 	HALT, 0, 0,
 };
 ```
@@ -301,7 +301,7 @@ With the tinyCPU's memory laid out, it is time to fill in the functions that dic
 	2. Use `memset()` to do this in one line reliably, or you can be explicit and set each array and value to 0 manually
 2. `void cpu_load(tinyCPU* cpu, uint8_t* prog, size_t len)`
 	1. Load `prog` into tinyCPU memory starting at memory address 0
-	2. You can do this anyway you like, however if you look up the docs for `memset()` you may find a standard function for copying memory as well if you get stuck
+	2. You can do this anyway you like, however if you look up the docs for `memset()` you may find a standard function for copying memory as well if you get stuck (you can always default to a for loop visiting each index and manually copying it over)
 3. `void cpu_fetch(tinyCPU* cpu)`
 	1. Use the program counter to get the current instruction and load each part into its byte array
 	2. Increment the counter by the instruction length
