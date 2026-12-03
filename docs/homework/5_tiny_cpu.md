@@ -18,7 +18,7 @@ It is also used by virtual machine and emulator developers so the can fully simu
 
 Remember this is an **EXTREMELY** simplified look at both real CPU specs and the process of emulation. However, this can be expanded upon to resemble other fully fleshed out CPU specs given enough time.
 
-Below is the website spec that is a little more explanatory and less true to real CPU specs. I had an LLM Chat bot develop a more real looking spec so you can see how to translate between the two. You can download it [[tinyCPU_spec.docx|here]].
+Below is the website spec that is a little more explanatory and less true to real CPU specs. I had an LLM Chat bot develop a more real looking spec so you can see how to translate between the two. You can download it [here](./tinyCPU_spec.docx).
 
 ### Overview
 
